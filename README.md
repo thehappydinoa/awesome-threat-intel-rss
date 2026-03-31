@@ -21,6 +21,11 @@ A curated list of blogs posting threat intel.
     * Web: http://www.darknet.org.uk/
     * Feed: http://www.darknet.org.uk/feed/
     * Subscribe: https://app.obstracts.com/
+* Rex Coleman
+    * Description: AI security research — multi-agent cascade attacks, prompt injection taxonomy, LLM watermark robustness, vulnerability prioritization with ML. Open-source tools and reproducible experiments.
+    * Web: https://rexcoleman.dev/
+    * Feed: https://rexcoleman.dev/index.xml
+    * Subscribe: https://app.obstracts.com/
 
 ---
 
