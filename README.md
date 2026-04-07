@@ -171,6 +171,11 @@ A curated list of blogs posting threat intel.
     * Web: https://www.intezer.com/blog/
     * Feed: https://www.intezer.com/blog/feed/
     * Subscribe: https://app.obstracts.com/
+* IRONSCALES Threat Intelligence
+    * Description: Daily threat intelligence analysis of real phishing attacks caught in the wild. Covers BEC, credential harvesting, brand impersonation, QR code phishing, TOAD/callback attacks, and SEG bypass techniques. Each post includes MITRE ATT&CK mapping and full IOC tables.
+    * Web: https://ironscales.com/threat-intelligence
+    * Feed: https://www.ironscales.com/threat-intelligence/rss.xml
+    * Subscribe: https://app.obstracts.com/
 * Krebs on Security
     * Description: Brian Krebs is a household name in information security, and his blog is among the most well known and respected in the space. A daily blog dedicated to investigative stories on cybercrime and computer security.
     * Web: https://krebsonsecurity.com/
