@@ -376,6 +376,11 @@ A curated list of blogs posting threat intel.
     * Web: https://blogs.quickheal.com/
     * Feed: https://blogs.quickheal.com/feed/
     * Subscribe: https://app.obstracts.com/
+* QuorumPulse (ENISA EUVD & CISA KEV)
+    * Description: Live EU ENISA EUVD and CISA KEV vulnerability advisories, zero-day exploit alerts, and MCP supply-chain security intelligence.
+    * Web: https://quorumpulse.com/euvd
+    * Feed: https://quorumpulse.com/euvd/feed.xml
+    * Subscribe:
 * The Record
     * Description: The Record by Recorded Future gives you exclusive, behind-the-scenes access to leaders, policymakers, researchers, and the people in the shadows of the cyber underground.
     * Web: https://therecord.media/
